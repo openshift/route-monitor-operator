@@ -11,6 +11,9 @@ parameters:
     required: true
   - name: IMAGE_DIGEST
     required: true
+  - name: RUNTIME_IMAGE_TAG_SUFFIX
+    value: ""
+    required: false
   - name: NAMESPACE
     value: openshift-route-monitor-operator
   - name: REPO_NAME
@@ -48,5 +51,5 @@ objects:
           spec:
             image: ${PKO_IMAGE}:${IMAGE_TAG}
             config:
-              image: ${OPERATOR_IMAGE}:${IMAGE_TAG}
+              image: ${OPERATOR_IMAGE}:${IMAGE_TAG}${RUNTIME_IMAGE_TAG_SUFFIX}
               version: ${IMAGE_TAG}
