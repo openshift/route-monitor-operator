@@ -24,7 +24,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/route-monitor-operator-tenant/openshift/route-monitor-operator:on-pr-{{revision}}-hummingbird
+    value: quay.io/redhat-user-workloads/route-monitor-operator-tenant/openshift/route-monitor-operator-hummingbird:on-pr-{{revision}}
   - name: image-expires-after
     value: 5d
   - name: dockerfile
@@ -32,7 +32,7 @@ spec:
   - name: path-context
     value: .
   taskRunTemplate:
-    serviceAccountName: build-pipeline-route-monitor-operator
+    serviceAccountName: build-pipeline-route-monitor-operator-hummingbird
   workspaces:
   - name: git-auth
     secret:
