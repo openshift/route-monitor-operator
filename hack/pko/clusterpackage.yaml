@@ -29,8 +29,8 @@ objects:
       name: route-monitor-operator-pko
     spec:
       clusterDeploymentSelector:
-      matchLabels:
-        api.openshift.com/managed: 'true'
+        matchLabels:
+          api.openshift.com/managed: 'true'
       resourceApplyMode: Sync
       resources:
         - apiVersion: v1
