@@ -1,4 +1,4 @@
-FROM quay.io/redhat-services-prod/openshift/boilerplate:latest AS builder
+FROM quay.io/redhat-services-prod/openshift/boilerplate:latest@sha256:7188e5a95a71e7c62a7806da5c0daaa272cf7f93a7c60f73e547cbf0f003a341 AS builder
 
 WORKDIR /workspace
 # Copy the Go Modules manifests
