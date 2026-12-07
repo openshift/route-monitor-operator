@@ -52,7 +52,7 @@ spec:
             - name: LOG_LEVEL
               value: "1"
             - name: BLACKBOX_IMAGE
-              value: quay.io/prometheus/blackbox-exporter@sha256:ea1c7aa3ef3f307cd03e85f34abb604478ccb90b567fc690da0cd9776da76b13
+              value: quay.io/prometheus/blackbox-exporter@sha256:d3ba6493692667093eba46635d7ab4ea31bc462825572990faac0bb824bdbd95
             - name: BLACKBOX_NAMESPACE
               valueFrom:
                 fieldRef:
