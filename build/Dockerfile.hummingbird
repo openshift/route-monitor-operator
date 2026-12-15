@@ -12,7 +12,7 @@ COPY . .
 RUN make go-build
 
 # FIPS-capable minimal runtime; the tag and digest remain visible to Renovate.
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:56cc6d0e84830bddc1101c66cb5c1c0d585105b57108515713b227e974709552
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:751c75f37dfd40a644c4d2f866949d2828ad21767dfcea55398037599b7da2af
 WORKDIR /
 COPY --from=builder /workspace/build/_output/bin/* /manager
 USER 65532:65532
