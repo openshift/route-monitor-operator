@@ -42,6 +42,7 @@ rules:
   - authorization.observability.openshift.io
   resources:
   - servicemonitors
+  - servicemonitors/crossnamespace
   verbs:
   - create
   - delete
