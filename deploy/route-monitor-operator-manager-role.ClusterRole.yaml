@@ -39,6 +39,15 @@ rules:
       - list
       - watch
   - apiGroups:
+      - authorization.observability.openshift.io
+    resources:
+      - servicemonitors
+      - servicemonitors/crossnamespace
+    verbs:
+      - create
+      - delete
+      - update
+  - apiGroups:
       - config.openshift.io
     resources:
       - clusterversions
