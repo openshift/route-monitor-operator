@@ -6,26 +6,26 @@ require (
 	github.com/go-logr/logr v1.4.4
 	github.com/google/gofuzz v1.2.0
 	github.com/hashicorp/go-version v1.9.0
-	github.com/onsi/ginkgo/v2 v2.35.0
-	github.com/onsi/gomega v1.42.1
-	github.com/openshift/api v0.0.0-20261111192622-61403fc4e89f
-	github.com/openshift/aws-vpce-operator v0.0.0-20241211114942-1daecf2e4364
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
+	github.com/openshift/api 40a487067b99
+	github.com/openshift/aws-vpce-operator v0.0.0-20261217174835-6b9744d2d4fe
 	github.com/openshift/hypershift/api v0.0.0-20241204143212-857ccab4fd7c
 	github.com/openshift/osde2e v0.0.0-20261027143422-36cc03a8312b
 	github.com/openshift/osde2e-common v0.0.0-20261009161925-ad86af2152ac
-	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.95.1
+	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.96.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.73.1
-	github.com/rhobs/obo-prometheus-operator/pkg/apis/monitoring v0.60.0-rhobs1
-	go.uber.org/mock v0.4.0
+	github.com/prometheus/common v0.74.0
+	github.com/rhobs/obo-prometheus-operator/pkg/apis/monitoring v0.87.0
+	go.uber.org/mock v0.6.0
 	gopkg.in/inf.v0 v0.9.1
-	k8s.io/api v0.37.2
-	k8s.io/apiextensions-apiserver v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.4
+	k8s.io/apiextensions-apiserver v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	k8s.io/kube-openapi v0.0.0-20260821135717-be32def86098
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
-	sigs.k8s.io/controller-runtime v0.25.2
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
+	sigs.k8s.io/controller-runtime v0.25.3
 )
 
 require (
